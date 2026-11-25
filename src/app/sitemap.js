@@ -15,12 +15,6 @@ export default async function sitemap() {
       changeFrequency: 'monthly',
     },
     {
-      url: `${BASE_URL}/about/`,
-      lastModified: new Date(),
-      priority: 0.8,
-      changeFrequency: 'monthly',
-    },
-    {
       url: `${BASE_URL}/blog/`,
       lastModified: new Date(),
       priority: 0.9,

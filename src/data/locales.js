@@ -15,7 +15,7 @@ export const messages = {
     heading: 'Technical Writer, Web Enthusiast, Amateur Baker',
     tagline: '',
     blogTitle: 'Personal Blog',
-    blogSubtitle: 'Beyond work',
+    blogSubtitle: 'Beyond Work',
     subtitle: 'Vanity/Portfolio site',
     githubAriaLabel: 'Follow on GitHub',
     linkedinAriaLabel: 'Follow on LinkedIn',
@@ -53,20 +53,6 @@ export const messages = {
     dateAriaLabel: '{start} until {end}',
     readArticle: 'Read article',
     companyLogoAlt: '{company} company logo',
-  },
-  about: {
-    title: 'About',
-    description: 'Technical writer in Edinburgh. Clear, usable docs.',
-    heading: 'Charlie Macnamara — Edinburgh, Scotland.',
-    paragraphs: [
-      'APIs, migrations, developer tools — things that actually get read.',
-      'Years of releases, migrations, and changes taught me where users stumble — and how to guide them.',
-    ],
-    followGitHub: 'Follow on GitHub',
-    followLinkedIn: 'Follow on LinkedIn',
-    email: 'mail@charliemacnamara.uk',
-    phone: '',
-    alt: 'Professional headshot of Charlie Macnamara, technical writer and developer',
   },
   portfolio: {
     title: 'Portfolio',
@@ -238,7 +224,7 @@ export const messages = {
   },
   notFound: {
     code: '404',
-    title: 'Page not found',
+    title: 'Page Not Found',
     message: "Sorry, we couldn't find the page you're looking for.",
     goHome: 'Go back home',
   },
@@ -254,7 +240,6 @@ export const messages = {
     noMore: 'No more articles to load',
   },
   nav: {
-    about: 'About',
     blog: 'Blog',
     portfolio: 'Portfolio',
     contact: 'Contact',
@@ -353,14 +338,14 @@ export const messages = {
     goToSlide: 'Go to slide {number}',
   },
   collapsibleToc: {
-    defaultTitle: 'On this page',
+    defaultTitle: 'On This Page',
   },
   loading: {
     defaultText: 'Loading...',
     defaultDescription: 'Please wait.',
   },
   errorBoundary: {
-    heading: 'Something went wrong',
+    heading: 'Something Went Wrong',
     defaultMessage: 'An unexpected error occurred',
     reload: 'Reload page',
   },
@@ -401,12 +386,12 @@ export const messages = {
     metaDescription:
       'Fixed-price websites for local businesses: online booking, card payments, Google Business Profile. No monthly fees.',
     eyebrow: 'Fixed price · No monthly fees',
-    heading: 'Websites that win customers',
+    heading: 'Websites That Win Customers',
     intro:
       'One fee covers design, build and maintenance. You run the business; I keep the site online.',
     pricing:
       "Sites cost <price>£300–£600</price>, depending on the features. Free consultations, in person where possible — I'm in Kirkcaldy.",
-    includesHeading: "What's included",
+    includesHeading: "What's Included",
     includes: [
       {
         title: 'Online booking',
@@ -441,7 +426,7 @@ export const messages = {
         body: 'name, address and phone, consistent across the web',
       },
     ],
-    proofHeading: 'Recent work',
+    proofHeading: 'Recent Work',
     proofSites: [
       {
         name: 'Davison Menswear & Kilt Hire',
@@ -457,7 +442,7 @@ export const messages = {
       },
     ],
     form: {
-      heading: 'Request a quote',
+      heading: 'Request a Quote',
       intro: 'No obligation. Tell me about your project.',
       reassurance: 'Replies within 24 hours',
       formAria: 'Contact form',

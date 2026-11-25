@@ -73,7 +73,6 @@ const MemoizedDesktopNavigation = memo(function DesktopNavigation(props) {
   return (
     <nav {...props} aria-label={t('desktopNav')}>
       <ul className="flex rounded-full bg-zinc-50/90 px-3 text-sm font-medium text-zinc-600 shadow-lg shadow-zinc-800/5 ring-1 ring-zinc-100/50 backdrop-blur dark:bg-zinc-800/90 dark:text-zinc-200 dark:ring-white/10">
-        <MemoizedNavItem href="/about">{t('about')}</MemoizedNavItem>
         <MemoizedNavItem href="/blog">{t('blog')}</MemoizedNavItem>
         <MemoizedNavItem href="/portfolio">{t('portfolio')}</MemoizedNavItem>
       </ul>

@@ -6,9 +6,6 @@ test.describe('navigation', () => {
 
     const nav = page.getByRole('navigation', { name: 'Main navigation' })
 
-    await nav.getByRole('link', { name: 'About' }).click()
-    await expect(page).toHaveURL(/\/about\/$/)
-
     await nav.getByRole('link', { name: 'Blog' }).click()
     await expect(page).toHaveURL(/\/blog\/$/)
 
@@ -17,7 +14,7 @@ test.describe('navigation', () => {
   })
 
   test('the avatar returns home', async ({ page }) => {
-    await page.goto('/about/')
+    await page.goto('/portfolio/')
 
     await page.getByRole('link', { name: 'Return to homepage' }).click()
     await expect(page).toHaveURL(/\/$/)

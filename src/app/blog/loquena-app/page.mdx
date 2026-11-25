@@ -47,7 +47,7 @@ Loquena's an offline first development toolkit. AAC + social skills.
 
 <TableOfContents />
 
-## What are AACs?
+## What Are AACs?
 
 **Augmentative and Alternative Communication** assists speech. Tap picture boards for synthesized speech.
 
@@ -301,6 +301,28 @@ Pass between the same device, or against a local CPU opponent.
 ## Proving It Works
 
 Every push runs the same pipeline, building on [Codemagic's](http://codemagic.io/) fresh device instance: static analysis, integration tests, then [Maestro](https://maestro.mobile.dev) drives end-to-end flows against a simulator. In production, [Sentry](https://sentry.io) watches for crashes.
+
+## Stim Toys
+
+The games teach. The next piece does something simpler: gives your hands something to do.
+
+Stimming is regulation, not a habit to manage. The trouble with physical stim toys is portability — you cannot take a jar of fidgets into a supermarket queue, and the phone is already in your pocket.
+
+So these are not games. No score, no timer, no streak, no way to fail.
+
+Each is a real 3D object you can turn with a finger, because rotation is itself a way to play. Three of them, not nine, because depth beats breadth:
+
+- **Pop pad** — a silicone board with sixteen domes. Press to invert one, sweep to run a row.
+- **Pinwheel** — blow at the microphone to spin it, thumb the ribbed grip, press the end cap. Three kinds of stimulation in one object.
+- **Twist cube** — a 2×2 puzzle. Turn a layer, feel the detents, let it snap.
+
+Haptics are a small vocabulary rather than a per-toy afterthought: pop, snap, ratchet, hum, impact. The same gesture feels the same wherever it appears, so the ratchet in the puzzle matches the ratchet under your thumb on the grip.
+
+All of it renders in Flutter through a hand-written polygon renderer — project, depth-sort, flat-shade into four tone bands, ink the edges. No game engine, no shader, and no image assets: the toys are geometry derived from a handful of numbers, so they scale to any screen and cost nothing to download.
+
+Two stay free. The third sits behind Pro, alongside the extra decks, soundscapes and profiles. One purchase, no subscription.
+
+On the microphone: audio is analysed in memory only. Never recorded, never stored, never sent. Decline it and the pinwheel still works without.
 
 ## What's Next
 

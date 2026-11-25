@@ -2,7 +2,6 @@ const { test, expect } = require('@playwright/test')
 
 const ROUTES = [
   'https://charliemacnamara.uk',
-  'https://charliemacnamara.uk/about/',
   'https://charliemacnamara.uk/blog/',
   'https://charliemacnamara.uk/portfolio/',
   'https://charliemacnamara.uk/contact/',
@@ -44,7 +43,7 @@ test.describe('seo files and 404 handling', () => {
   })
 
   test('each page declares a canonical URL', async ({ page }) => {
-    for (const path of ['/', '/about/', '/contact/']) {
+    for (const path of ['/', '/contact/']) {
       await page.goto(path)
       const canonical = page.locator('link[rel="canonical"]')
       await expect(canonical, `${path} canonical`).toHaveCount(1)
@@ -59,7 +58,7 @@ test.describe('seo files and 404 handling', () => {
     const response = await page.goto('/definitely-not-a-real-page/')
 
     expect(response?.status()).toBe(404)
-    await expect(page.locator('h1')).toHaveText('Page not found')
+    await expect(page.locator('h1')).toHaveText('Page Not Found')
     await expect(page.getByRole('link', { name: 'Go back home' })).toBeVisible()
   })
 })

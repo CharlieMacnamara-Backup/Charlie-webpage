@@ -36,7 +36,7 @@ export default function TableOfContents({ title, className = '' }) {
 
       for (const heading of headings) {
         const text = heading.textContent || ''
-        if (!text || text === 'Table of Contents' || text === 'On this page')
+        if (!text || text === 'Table of Contents' || text === 'On This Page')
           continue
 
         const id = heading.id || slugify(text)

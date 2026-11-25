@@ -25,7 +25,6 @@ describe('sitemap', () => {
   it('emits every route including static pages and blog posts', () => {
     const urls = entries.map((entry) => entry.url)
     expect(urls).toContain(BASE_URL)
-    expect(urls).toContain(`${BASE_URL}/about/`)
     expect(urls).toContain(`${BASE_URL}/blog/`)
     expect(urls).toContain(`${BASE_URL}/portfolio/`)
     expect(urls).toContain(`${BASE_URL}/contact/`)

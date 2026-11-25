@@ -7,15 +7,10 @@ const PAGES = [
     path: '/',
     h1: 'Technical Writer, Web Enthusiast, Amateur Baker',
   },
-  {
-    name: 'about',
-    path: '/about/',
-    h1: 'Charlie Macnamara — Edinburgh, Scotland.',
-  },
   { name: 'blog index', path: '/blog/', h1: 'Beyond Work' },
   { name: 'portfolio', path: '/portfolio/', h1: 'Selected Works' },
   { name: 'privacy', path: '/privacy/', h1: 'Privacy Policy' },
-  { name: 'contact', path: '/contact/', h1: 'Websites that win customers' },
+  { name: 'contact', path: '/contact/', h1: 'Websites That Win Customers' },
 ]
 
 // Published posts only. `loquena-app` is a draft (page.dev.md) and must stay hidden.

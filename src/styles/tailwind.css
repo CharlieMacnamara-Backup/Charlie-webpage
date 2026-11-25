@@ -101,6 +101,9 @@
   }
 
   html {
+    /* Scale the whole site up 10% (16px -> 17.6px base). All rem-based
+       Tailwind type and spacing scales from this. */
+    font-size: 110%;
     scroll-behavior: smooth;
   }
 
